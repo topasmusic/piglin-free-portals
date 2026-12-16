@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.4 · Minecraft 26.4 Fabric
+
+- Added Fabric support for Minecraft 26.4.
+
 ## 1.1.3
 
 - Added Minecraft `26.3` support.

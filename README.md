@@ -1,5 +1,7 @@
 # Piglin Free Portals
 
+A separate Fabric build for Minecraft 26.4 is available in the `26.4` source line.
+
 This repository contains four maintained version lines of `Piglin Free Portals`.
 
 - `1.21.11/` is the legacy line for Minecraft `1.21.11`.
